@@ -1,0 +1,23 @@
+{
+  "name": "Naveen Prasad M",
+  "role": "MCA Student | Aspiring Developer",
+  "about": "An ambitious MCA student and aspiring Software Developer with a deep interest in Cybersecurity, Cloud Computing, and modern Full-stack development. I am passionate about building secure, scalable applications and thrive on solving complex real-world challenges through innovative technology solutions.",
+  "skills": [
+    "HTML5 / CSS3",
+    "JavaScript (ES6+)",
+    "Python",
+    "SQL & DBMS",
+    ".NET Framework",
+    "Cybersecurity Fundamentals",
+    "Cloud Computing",
+    "Networking"
+  ],
+  "projects": [
+    {
+      "title": "Secure Cloud Data Using NTRU Cryptography",
+      "description": "Implemented a quantum-resistant encryption framework to enhance data security in cloud environments, focusing on robustness and high-speed data protection."
+    }
+  ],
+  "email": "naveenm2004na@gmail.com",
+  "github": "https://github.com/naveenprasadm"
+}
